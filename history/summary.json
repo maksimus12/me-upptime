@@ -4,19 +4,19 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
-    "uptime": "99.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "99.37%",
+    "status": "down",
+    "uptime": "99.38%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.70%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.38%",
     "time": 451,
     "timeDay": 178,
-    "timeWeek": 361,
-    "timeMonth": 407,
+    "timeWeek": 378,
+    "timeMonth": 410,
     "timeYear": 451,
     "dailyMinutesDown": {
-      "2026-09-02": 70,
+      "2026-09-02": 43,
       "2026-09-03": 59,
       "2026-09-04": 153,
       "2026-09-06": 40,
@@ -62,7 +62,8 @@
       "2026-10-27": 47,
       "2026-10-29": 23,
       "2026-11-16": 19,
-      "2026-11-28": 20
+      "2026-11-28": 20,
+      "2026-12-01": 10
     }
   },
   {
@@ -70,19 +71,18 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.34%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.80%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.34%",
     "time": 707,
     "timeDay": 624,
-    "timeWeek": 771,
-    "timeMonth": 1169,
+    "timeWeek": 773,
+    "timeMonth": 1175,
     "timeYear": 707,
     "dailyMinutesDown": {
-      "2026-08-26": 26,
       "2026-08-27": 186,
       "2026-08-29": 93,
       "2026-08-30": 19,
@@ -132,7 +132,8 @@
       "2026-10-25": 24,
       "2026-10-27": 37,
       "2026-10-29": 18,
-      "2026-11-28": 15
+      "2026-11-28": 15,
+      "2026-12-01": 5
     }
   },
   {
@@ -140,19 +141,19 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
-    "uptime": "99.35%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "99.36%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.35%",
+    "uptimeYear": "99.36%",
     "time": 753,
     "timeDay": 459,
-    "timeWeek": 706,
-    "timeMonth": 754,
+    "timeWeek": 726,
+    "timeMonth": 759,
     "timeYear": 753,
     "dailyMinutesDown": {
-      "2026-08-16": 35,
+      "2026-08-16": 16,
       "2026-08-18": 16,
       "2026-08-19": 41,
       "2026-08-20": 22,
@@ -206,7 +207,8 @@
       "2026-10-23": 21,
       "2026-10-24": 99,
       "2026-10-25": 24,
-      "2026-10-27": 16
+      "2026-10-27": 16,
+      "2026-12-01": 1
     }
   }
 ]
