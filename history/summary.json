@@ -4,19 +4,18 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.38%",
-    "uptimeDay": "97.68%",
-    "uptimeWeek": "99.27%",
-    "uptimeMonth": "99.79%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.17%",
+    "uptimeMonth": "99.76%",
     "uptimeYear": "99.38%",
     "time": 451,
     "timeDay": 489,
-    "timeWeek": 434,
+    "timeWeek": 429,
     "timeMonth": 431,
     "timeYear": 451,
     "dailyMinutesDown": {
-      "2026-09-02": 18,
       "2026-09-03": 59,
       "2026-09-04": 153,
       "2026-09-06": 40,
@@ -64,7 +63,8 @@
       "2026-11-16": 19,
       "2026-11-28": 20,
       "2026-12-02": 21,
-      "2026-12-03": 33
+      "2026-12-03": 33,
+      "2026-12-04": 10
     }
   },
   {
@@ -72,19 +72,19 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
-    "uptime": "99.38%",
-    "uptimeDay": "97.70%",
-    "uptimeWeek": "99.36%",
-    "uptimeMonth": "99.85%",
-    "uptimeYear": "99.38%",
+    "status": "down",
+    "uptime": "99.39%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.31%",
+    "uptimeMonth": "99.84%",
+    "uptimeYear": "99.39%",
     "time": 709,
-    "timeDay": 1057,
-    "timeWeek": 966,
+    "timeDay": 1486,
+    "timeWeek": 990,
     "timeMonth": 1249,
     "timeYear": 709,
     "dailyMinutesDown": {
-      "2026-08-29": 93,
+      "2026-08-29": 65,
       "2026-08-30": 19,
       "2026-08-31": 33,
       "2026-09-01": 113,
@@ -134,7 +134,8 @@
       "2026-10-29": 18,
       "2026-11-28": 15,
       "2026-12-02": 16,
-      "2026-12-03": 33
+      "2026-12-03": 33,
+      "2026-12-04": 5
     }
   },
   {
@@ -142,19 +143,18 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.36%",
-    "uptimeDay": "97.71%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "99.67%",
     "uptimeMonth": "99.92%",
     "uptimeYear": "99.36%",
     "time": 754,
-    "timeDay": 827,
-    "timeWeek": 916,
+    "timeDay": 551,
+    "timeWeek": 925,
     "timeMonth": 801,
     "timeYear": 754,
     "dailyMinutesDown": {
-      "2026-08-16": 16,
       "2026-08-18": 16,
       "2026-08-19": 41,
       "2026-08-20": 22,
@@ -209,7 +209,8 @@
       "2026-10-24": 99,
       "2026-10-25": 24,
       "2026-10-27": 16,
-      "2026-12-03": 33
+      "2026-12-03": 33,
+      "2026-12-04": 1
     }
   }
 ]
