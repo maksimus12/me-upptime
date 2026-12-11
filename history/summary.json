@@ -4,14 +4,14 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.40%",
-    "uptimeDay": "99.26%",
+    "uptimeDay": "99.32%",
     "uptimeWeek": "99.56%",
-    "uptimeMonth": "99.68%",
+    "uptimeMonth": "99.69%",
     "uptimeYear": "99.40%",
     "time": 449,
-    "timeDay": 289,
+    "timeDay": 288,
     "timeWeek": 304,
     "timeMonth": 386,
     "timeYear": 449,
@@ -64,7 +64,7 @@
       "2026-12-02": 21,
       "2026-12-03": 33,
       "2026-12-10": 34,
-      "2026-12-11": 11
+      "2026-12-11": 10
     }
   },
   {
@@ -72,14 +72,14 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
-    "uptime": "99.40%",
-    "uptimeDay": "99.59%",
-    "uptimeWeek": "99.94%",
+    "status": "down",
+    "uptime": "99.41%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
     "uptimeMonth": "99.84%",
-    "uptimeYear": "99.40%",
+    "uptimeYear": "99.41%",
     "time": 712,
-    "timeDay": 1174,
+    "timeDay": 1160,
     "timeWeek": 998,
     "timeMonth": 1221,
     "timeYear": 712,
@@ -135,7 +135,7 @@
       "2026-11-28": 15,
       "2026-12-02": 16,
       "2026-12-03": 33,
-      "2026-12-11": 6
+      "2026-12-11": 5
     }
   },
   {
@@ -143,14 +143,14 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.38%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.92%",
     "uptimeYear": "99.38%",
     "time": 755,
-    "timeDay": 546,
+    "timeDay": 559,
     "timeWeek": 826,
     "timeMonth": 781,
     "timeYear": 755,
@@ -210,7 +210,7 @@
       "2026-10-25": 24,
       "2026-10-27": 16,
       "2026-12-03": 33,
-      "2026-12-11": 1
+      "2026-12-11": 0
     }
   }
 ]
