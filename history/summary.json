@@ -4,14 +4,14 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "94.42%",
-    "uptimeWeek": "97.43%",
-    "uptimeMonth": "99.19%",
+    "uptimeDay": "94.86%",
+    "uptimeWeek": "97.46%",
+    "uptimeMonth": "99.20%",
     "uptimeYear": "99.41%",
     "time": 446,
-    "timeDay": 221,
+    "timeDay": 235,
     "timeWeek": 269,
     "timeMonth": 351,
     "timeYear": 446,
@@ -63,7 +63,7 @@
       "2026-12-10": 34,
       "2026-12-11": 25,
       "2026-12-12": 121,
-      "2026-12-13": 77
+      "2026-12-13": 74
     }
   },
   {
@@ -71,14 +71,14 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "95.43%",
-    "uptimeWeek": "98.15%",
-    "uptimeMonth": "99.43%",
+    "uptimeDay": "95.86%",
+    "uptimeWeek": "98.19%",
+    "uptimeMonth": "99.44%",
     "uptimeYear": "99.41%",
     "time": 715,
-    "timeDay": 1123,
+    "timeDay": 1124,
     "timeWeek": 982,
     "timeMonth": 961,
     "timeYear": 715,
@@ -133,7 +133,7 @@
       "2026-12-03": 33,
       "2026-12-11": 20,
       "2026-12-12": 102,
-      "2026-12-13": 64
+      "2026-12-13": 60
     }
   },
   {
@@ -141,14 +141,14 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.39%",
-    "uptimeDay": "96.44%",
-    "uptimeWeek": "98.53%",
+    "uptimeDay": "96.86%",
+    "uptimeWeek": "98.57%",
     "uptimeMonth": "99.59%",
     "uptimeYear": "99.39%",
     "time": 755,
-    "timeDay": 769,
+    "timeDay": 732,
     "timeWeek": 783,
     "timeMonth": 777,
     "timeYear": 755,
@@ -205,7 +205,7 @@
       "2026-12-03": 33,
       "2026-12-11": 16,
       "2026-12-12": 84,
-      "2026-12-13": 49
+      "2026-12-13": 45
     }
   }
 ]
