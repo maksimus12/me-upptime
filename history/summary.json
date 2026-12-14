@@ -4,11 +4,11 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "97.25%",
-    "uptimeWeek": "97.42%",
-    "uptimeMonth": "99.19%",
+    "uptimeDay": "97.56%",
+    "uptimeWeek": "97.46%",
+    "uptimeMonth": "99.20%",
     "uptimeYear": "99.41%",
     "time": 446,
     "timeDay": 251,
@@ -64,7 +64,7 @@
       "2026-12-11": 25,
       "2026-12-12": 121,
       "2026-12-13": 64,
-      "2026-12-14": 14
+      "2026-12-14": 10
     }
   },
   {
@@ -72,11 +72,11 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "97.92%",
-    "uptimeWeek": "98.14%",
-    "uptimeMonth": "99.43%",
+    "uptimeDay": "98.22%",
+    "uptimeWeek": "98.18%",
+    "uptimeMonth": "99.44%",
     "uptimeYear": "99.41%",
     "time": 717,
     "timeDay": 1085,
@@ -135,7 +135,7 @@
       "2026-12-11": 20,
       "2026-12-12": 102,
       "2026-12-13": 55,
-      "2026-12-14": 9
+      "2026-12-14": 5
     }
   },
   {
@@ -143,10 +143,10 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.39%",
-    "uptimeDay": "98.59%",
-    "uptimeWeek": "98.53%",
+    "uptimeDay": "98.88%",
+    "uptimeWeek": "98.57%",
     "uptimeMonth": "99.59%",
     "uptimeYear": "99.39%",
     "time": 755,
@@ -208,7 +208,7 @@
       "2026-12-11": 16,
       "2026-12-12": 84,
       "2026-12-13": 45,
-      "2026-12-14": 5
+      "2026-12-14": 0
     }
   }
 ]
