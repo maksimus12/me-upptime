@@ -6,9 +6,9 @@
     "slug": "mission-eurasia-field",
     "status": "up",
     "uptime": "99.42%",
-    "uptimeDay": "98.19%",
-    "uptimeWeek": "97.07%",
-    "uptimeMonth": "99.11%",
+    "uptimeDay": "98.93%",
+    "uptimeWeek": "97.18%",
+    "uptimeMonth": "99.14%",
     "uptimeYear": "99.42%",
     "time": 444,
     "timeDay": 252,
@@ -16,7 +16,7 @@
     "timeMonth": 332,
     "timeYear": 444,
     "dailyMinutesDown": {
-      "2026-09-10": 47,
+      "2026-09-10": 66,
       "2026-09-11": 16,
       "2026-09-12": 117,
       "2026-09-13": 46,
@@ -64,7 +64,7 @@
       "2026-12-12": 121,
       "2026-12-13": 64,
       "2026-12-14": 23,
-      "2026-12-15": 26
+      "2026-12-15": 15
     }
   },
   {
@@ -73,17 +73,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
     "status": "up",
-    "uptime": "99.42%",
-    "uptimeDay": "98.54%",
-    "uptimeWeek": "97.84%",
-    "uptimeMonth": "99.36%",
-    "uptimeYear": "99.42%",
+    "uptime": "99.41%",
+    "uptimeDay": "98.95%",
+    "uptimeWeek": "97.90%",
+    "uptimeMonth": "99.37%",
+    "uptimeYear": "99.41%",
     "time": 719,
     "timeDay": 933,
     "timeWeek": 991,
     "timeMonth": 968,
     "timeYear": 719,
     "dailyMinutesDown": {
+      "2026-09-01": 21,
       "2026-09-02": 104,
       "2026-09-03": 49,
       "2026-09-04": 122,
@@ -135,7 +136,7 @@
       "2026-12-12": 102,
       "2026-12-13": 55,
       "2026-12-14": 19,
-      "2026-12-15": 21
+      "2026-12-15": 15
     }
   },
   {
@@ -145,9 +146,9 @@
     "slug": "empower-landing",
     "status": "up",
     "uptime": "99.39%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "98.56%",
-    "uptimeMonth": "99.59%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.57%",
+    "uptimeMonth": "99.60%",
     "uptimeYear": "99.39%",
     "time": 753,
     "timeDay": 580,
@@ -155,6 +156,7 @@
     "timeMonth": 745,
     "timeYear": 753,
     "dailyMinutesDown": {
+      "2026-08-24": 16,
       "2026-08-25": 25,
       "2026-08-26": 67,
       "2026-08-27": 182,
@@ -207,8 +209,7 @@
       "2026-12-03": 33,
       "2026-12-11": 16,
       "2026-12-12": 84,
-      "2026-12-13": 45,
-      "2026-12-15": 1
+      "2026-12-13": 45
     }
   }
 ]
