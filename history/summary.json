@@ -4,14 +4,14 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "down",
-    "uptime": "99.42%",
-    "uptimeDay": "92.22%",
-    "uptimeWeek": "95.08%",
-    "uptimeMonth": "98.56%",
-    "uptimeYear": "99.42%",
+    "status": "up",
+    "uptime": "99.41%",
+    "uptimeDay": "91.25%",
+    "uptimeWeek": "94.85%",
+    "uptimeMonth": "98.51%",
+    "uptimeYear": "99.41%",
     "time": 439,
-    "timeDay": 287,
+    "timeDay": 280,
     "timeWeek": 260,
     "timeMonth": 306,
     "timeYear": 439,
@@ -64,7 +64,7 @@
       "2026-12-16": 25,
       "2026-12-17": 103,
       "2026-12-18": 133,
-      "2026-12-19": 10
+      "2026-12-19": 32
     }
   },
   {
@@ -72,16 +72,16 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "down",
+    "status": "up",
     "uptime": "99.44%",
-    "uptimeDay": "94.13%",
-    "uptimeWeek": "96.07%",
-    "uptimeMonth": "98.90%",
+    "uptimeDay": "92.58%",
+    "uptimeWeek": "95.85%",
+    "uptimeMonth": "98.85%",
     "uptimeYear": "99.44%",
     "time": 726,
-    "timeDay": 995,
-    "timeWeek": 982,
-    "timeMonth": 976,
+    "timeDay": 1045,
+    "timeWeek": 984,
+    "timeMonth": 978,
     "timeYear": 726,
     "dailyMinutesDown": {
       "2026-09-06": 35,
@@ -136,7 +136,7 @@
       "2026-12-16": 21,
       "2026-12-17": 83,
       "2026-12-18": 96,
-      "2026-12-19": 5
+      "2026-12-19": 27
     }
   },
   {
@@ -144,17 +144,17 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "down",
-    "uptime": "99.45%",
-    "uptimeDay": "95.46%",
-    "uptimeWeek": "97.29%",
-    "uptimeMonth": "99.27%",
-    "uptimeYear": "99.45%",
-    "time": 751,
-    "timeDay": 724,
-    "timeWeek": 683,
-    "timeMonth": 722,
-    "timeYear": 751,
+    "status": "up",
+    "uptime": "99.44%",
+    "uptimeDay": "93.92%",
+    "uptimeWeek": "97.07%",
+    "uptimeMonth": "99.21%",
+    "uptimeYear": "99.44%",
+    "time": 752,
+    "timeDay": 722,
+    "timeWeek": 690,
+    "timeMonth": 726,
+    "timeYear": 752,
     "dailyMinutesDown": {
       "2026-08-30": 19,
       "2026-08-31": 33,
@@ -208,7 +208,7 @@
       "2026-12-16": 16,
       "2026-12-17": 64,
       "2026-12-18": 65,
-      "2026-12-19": 0
+      "2026-12-19": 23
     }
   }
 ]
