@@ -4,14 +4,14 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "93.97%",
-    "uptimeWeek": "95.33%",
+    "uptimeDay": "94.03%",
+    "uptimeWeek": "95.34%",
     "uptimeMonth": "98.20%",
     "uptimeYear": "99.41%",
     "time": 437,
-    "timeDay": 287,
+    "timeDay": 291,
     "timeWeek": 269,
     "timeMonth": 297,
     "timeYear": 437,
@@ -64,7 +64,7 @@
       "2026-12-17": 103,
       "2026-12-18": 133,
       "2026-12-19": 109,
-      "2026-12-20": 61
+      "2026-12-20": 60
     }
   },
   {
@@ -72,14 +72,14 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "95.31%",
-    "uptimeWeek": "96.33%",
+    "uptimeDay": "95.36%",
+    "uptimeWeek": "96.34%",
     "uptimeMonth": "98.60%",
     "uptimeYear": "99.45%",
     "time": 730,
-    "timeDay": 953,
+    "timeDay": 943,
     "timeWeek": 996,
     "timeMonth": 978,
     "timeYear": 730,
@@ -133,7 +133,7 @@
       "2026-12-17": 83,
       "2026-12-18": 96,
       "2026-12-19": 89,
-      "2026-12-20": 48
+      "2026-12-20": 47
     }
   },
   {
@@ -141,14 +141,14 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.46%",
-    "uptimeDay": "96.65%",
-    "uptimeWeek": "97.55%",
+    "uptimeDay": "96.69%",
+    "uptimeWeek": "97.56%",
     "uptimeMonth": "99.03%",
     "uptimeYear": "99.46%",
     "time": 752,
-    "timeDay": 774,
+    "timeDay": 722,
     "timeWeek": 691,
     "timeMonth": 730,
     "timeYear": 752,
@@ -203,7 +203,7 @@
       "2026-12-17": 64,
       "2026-12-18": 65,
       "2026-12-19": 71,
-      "2026-12-20": 33
+      "2026-12-20": 32
     }
   }
 ]
