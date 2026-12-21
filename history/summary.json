@@ -4,15 +4,15 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "86.91%",
-    "uptimeWeek": "93.55%",
+    "uptimeDay": "86.97%",
+    "uptimeWeek": "93.56%",
     "uptimeMonth": "97.73%",
     "uptimeYear": "99.41%",
     "time": 434,
     "timeDay": 241,
-    "timeWeek": 260,
+    "timeWeek": 261,
     "timeMonth": 292,
     "timeYear": 434,
     "dailyMinutesDown": {
@@ -63,7 +63,7 @@
       "2026-12-18": 133,
       "2026-12-19": 109,
       "2026-12-20": 152,
-      "2026-12-21": 112
+      "2026-12-21": 111
     }
   },
   {
@@ -71,15 +71,15 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "88.93%",
+    "uptimeDay": "88.99%",
     "uptimeWeek": "94.79%",
     "uptimeMonth": "98.21%",
     "uptimeYear": "99.45%",
     "time": 731,
     "timeDay": 778,
-    "timeWeek": 958,
+    "timeWeek": 962,
     "timeMonth": 964,
     "timeYear": 731,
     "dailyMinutesDown": {
@@ -131,7 +131,7 @@
       "2026-12-18": 96,
       "2026-12-19": 89,
       "2026-12-20": 126,
-      "2026-12-21": 98
+      "2026-12-21": 97
     }
   },
   {
@@ -139,15 +139,15 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.46%",
-    "uptimeDay": "92.61%",
+    "uptimeDay": "92.66%",
     "uptimeWeek": "96.35%",
-    "uptimeMonth": "98.75%",
+    "uptimeMonth": "98.76%",
     "uptimeYear": "99.46%",
     "time": 753,
     "timeDay": 811,
-    "timeWeek": 726,
+    "timeWeek": 728,
     "timeMonth": 743,
     "timeYear": 753,
     "dailyMinutesDown": {
@@ -200,7 +200,7 @@
       "2026-12-18": 65,
       "2026-12-19": 71,
       "2026-12-20": 96,
-      "2026-12-21": 59
+      "2026-12-21": 58
     }
   }
 ]
