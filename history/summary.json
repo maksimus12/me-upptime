@@ -4,14 +4,14 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "96.20%",
-    "uptimeWeek": "92.93%",
-    "uptimeMonth": "97.44%",
+    "uptimeDay": "97.53%",
+    "uptimeWeek": "92.97%",
+    "uptimeMonth": "97.45%",
     "uptimeYear": "99.41%",
     "time": 431,
-    "timeDay": 226,
+    "timeDay": 227,
     "timeWeek": 257,
     "timeMonth": 272,
     "timeYear": 431,
@@ -64,7 +64,7 @@
       "2026-12-21": 127,
       "2026-12-22": 47,
       "2026-12-23": 53,
-      "2026-12-24": 13
+      "2026-12-24": 10
     }
   },
   {
@@ -72,14 +72,14 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "96.88%",
-    "uptimeWeek": "94.31%",
-    "uptimeMonth": "97.97%",
+    "uptimeDay": "98.19%",
+    "uptimeWeek": "94.35%",
+    "uptimeMonth": "97.98%",
     "uptimeYear": "99.45%",
     "time": 735,
-    "timeDay": 900,
+    "timeDay": 930,
     "timeWeek": 966,
     "timeMonth": 970,
     "timeYear": 735,
@@ -133,7 +133,7 @@
       "2026-12-21": 113,
       "2026-12-22": 37,
       "2026-12-23": 44,
-      "2026-12-24": 8
+      "2026-12-24": 5
     }
   },
   {
@@ -141,14 +141,14 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.49%",
-    "uptimeDay": "97.56%",
-    "uptimeWeek": "95.98%",
-    "uptimeMonth": "98.60%",
+    "uptimeDay": "98.85%",
+    "uptimeWeek": "96.01%",
+    "uptimeMonth": "98.61%",
     "uptimeYear": "99.49%",
     "time": 751,
-    "timeDay": 650,
+    "timeDay": 614,
     "timeWeek": 734,
     "timeMonth": 730,
     "timeYear": 751,
@@ -202,7 +202,7 @@
       "2026-12-21": 74,
       "2026-12-22": 16,
       "2026-12-23": 34,
-      "2026-12-24": 4
+      "2026-12-24": 0
     }
   }
 ]
