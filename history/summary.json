@@ -4,14 +4,14 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "down",
+    "status": "up",
     "uptime": "99.42%",
-    "uptimeDay": "96.42%",
+    "uptimeDay": "96.37%",
     "uptimeWeek": "94.12%",
     "uptimeMonth": "97.35%",
     "uptimeYear": "99.42%",
     "time": 428,
-    "timeDay": 185,
+    "timeDay": 186,
     "timeWeek": 248,
     "timeMonth": 266,
     "timeYear": 428,
@@ -64,7 +64,7 @@
       "2026-12-22": 47,
       "2026-12-23": 53,
       "2026-12-24": 26,
-      "2026-12-25": 26
+      "2026-12-25": 27
     }
   },
   {
@@ -72,15 +72,15 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "down",
+    "status": "up",
     "uptime": "99.46%",
-    "uptimeDay": "97.09%",
+    "uptimeDay": "97.05%",
     "uptimeWeek": "95.13%",
     "uptimeMonth": "97.89%",
     "uptimeYear": "99.46%",
     "time": 736,
-    "timeDay": 903,
-    "timeWeek": 926,
+    "timeDay": 913,
+    "timeWeek": 927,
     "timeMonth": 959,
     "timeYear": 736,
     "dailyMinutesDown": {
@@ -133,7 +133,7 @@
       "2026-12-22": 37,
       "2026-12-23": 44,
       "2026-12-24": 21,
-      "2026-12-25": 21
+      "2026-12-25": 22
     }
   },
   {
@@ -141,15 +141,15 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "down",
+    "status": "up",
     "uptime": "99.49%",
-    "uptimeDay": "97.77%",
-    "uptimeWeek": "96.49%",
+    "uptimeDay": "97.73%",
+    "uptimeWeek": "96.48%",
     "uptimeMonth": "98.53%",
     "uptimeYear": "99.49%",
     "time": 749,
-    "timeDay": 581,
-    "timeWeek": 710,
+    "timeDay": 576,
+    "timeWeek": 708,
     "timeMonth": 716,
     "timeYear": 749,
     "dailyMinutesDown": {
@@ -202,7 +202,7 @@
       "2026-12-22": 16,
       "2026-12-23": 34,
       "2026-12-24": 16,
-      "2026-12-25": 16
+      "2026-12-25": 17
     }
   }
 ]
