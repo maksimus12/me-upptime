@@ -6,17 +6,17 @@
     "slug": "mission-eurasia-field",
     "status": "up",
     "uptime": "99.41%",
-    "uptimeDay": "97.48%",
-    "uptimeWeek": "93.46%",
-    "uptimeMonth": "97.39%",
+    "uptimeDay": "98.22%",
+    "uptimeWeek": "93.64%",
+    "uptimeMonth": "97.41%",
     "uptimeYear": "99.41%",
     "time": 429,
     "timeDay": 238,
-    "timeWeek": 256,
+    "timeWeek": 257,
     "timeMonth": 270,
     "timeYear": 429,
     "dailyMinutesDown": {
-      "2026-09-21": 17,
+      "2026-09-21": 41,
       "2026-09-22": 88,
       "2026-09-23": 63,
       "2026-09-24": 90,
@@ -64,7 +64,7 @@
       "2026-12-21": 127,
       "2026-12-22": 47,
       "2026-12-23": 53,
-      "2026-12-24": 37
+      "2026-12-24": 26
     }
   },
   {
@@ -74,16 +74,17 @@
     "slug": "mission-in-profession-landing",
     "status": "up",
     "uptime": "99.45%",
-    "uptimeDay": "98.15%",
-    "uptimeWeek": "94.75%",
-    "uptimeMonth": "97.93%",
+    "uptimeDay": "98.55%",
+    "uptimeWeek": "94.83%",
+    "uptimeMonth": "97.94%",
     "uptimeYear": "99.45%",
     "time": 736,
     "timeDay": 830,
-    "timeWeek": 923,
+    "timeWeek": 928,
     "timeMonth": 959,
     "timeYear": 736,
     "dailyMinutesDown": {
+      "2026-09-15": 21,
       "2026-09-16": 102,
       "2026-09-18": 36,
       "2026-09-21": 96,
@@ -132,7 +133,7 @@
       "2026-12-21": 113,
       "2026-12-22": 37,
       "2026-12-23": 44,
-      "2026-12-24": 27
+      "2026-12-24": 21
     }
   },
   {
@@ -142,16 +143,17 @@
     "slug": "empower-landing",
     "status": "up",
     "uptime": "99.49%",
-    "uptimeDay": "98.82%",
-    "uptimeWeek": "96.32%",
+    "uptimeDay": "98.89%",
+    "uptimeWeek": "96.33%",
     "uptimeMonth": "98.57%",
     "uptimeYear": "99.49%",
     "time": 749,
     "timeDay": 559,
-    "timeWeek": 715,
+    "timeWeek": 716,
     "timeMonth": 718,
     "timeYear": 749,
     "dailyMinutesDown": {
+      "2026-09-08": 20,
       "2026-09-10": 47,
       "2026-09-11": 16,
       "2026-09-12": 108,
@@ -200,7 +202,7 @@
       "2026-12-21": 74,
       "2026-12-22": 16,
       "2026-12-23": 34,
-      "2026-12-24": 17
+      "2026-12-24": 16
     }
   }
 ]
