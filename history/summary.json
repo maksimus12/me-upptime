@@ -4,12 +4,12 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "down",
-    "uptime": "99.42%",
-    "uptimeDay": "94.64%",
+    "status": "up",
+    "uptime": "99.41%",
+    "uptimeDay": "94.60%",
     "uptimeWeek": "94.13%",
     "uptimeMonth": "97.23%",
-    "uptimeYear": "99.42%",
+    "uptimeYear": "99.41%",
     "time": 427,
     "timeDay": 205,
     "timeWeek": 246,
@@ -64,7 +64,7 @@
       "2026-12-22": 47,
       "2026-12-23": 53,
       "2026-12-24": 26,
-      "2026-12-25": 78
+      "2026-12-25": 79
     }
   },
   {
@@ -72,15 +72,15 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "down",
+    "status": "up",
     "uptime": "99.46%",
-    "uptimeDay": "95.66%",
+    "uptimeDay": "95.61%",
     "uptimeWeek": "95.14%",
     "uptimeMonth": "97.80%",
     "uptimeYear": "99.46%",
     "time": 739,
-    "timeDay": 1166,
-    "timeWeek": 948,
+    "timeDay": 1160,
+    "timeWeek": 949,
     "timeMonth": 967,
     "timeYear": 739,
     "dailyMinutesDown": {
@@ -133,7 +133,7 @@
       "2026-12-22": 37,
       "2026-12-23": 44,
       "2026-12-24": 21,
-      "2026-12-25": 63
+      "2026-12-25": 64
     }
   },
   {
@@ -141,16 +141,16 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "down",
+    "status": "up",
     "uptime": "99.50%",
-    "uptimeDay": "96.66%",
-    "uptimeWeek": "96.50%",
+    "uptimeDay": "96.63%",
+    "uptimeWeek": "96.49%",
     "uptimeMonth": "98.46%",
     "uptimeYear": "99.50%",
     "time": 749,
-    "timeDay": 713,
-    "timeWeek": 710,
-    "timeMonth": 718,
+    "timeDay": 698,
+    "timeWeek": 708,
+    "timeMonth": 717,
     "timeYear": 749,
     "dailyMinutesDown": {
       "2026-09-12": 108,
@@ -200,7 +200,7 @@
       "2026-12-22": 16,
       "2026-12-23": 34,
       "2026-12-24": 16,
-      "2026-12-25": 48
+      "2026-12-25": 49
     }
   }
 ]
