@@ -4,10 +4,10 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "98.51%",
-    "uptimeWeek": "95.70%",
+    "uptimeDay": "98.57%",
+    "uptimeWeek": "95.86%",
     "uptimeMonth": "97.21%",
     "uptimeYear": "99.42%",
     "time": 425,
@@ -66,7 +66,7 @@
       "2026-12-24": 26,
       "2026-12-25": 68,
       "2026-12-26": 11,
-      "2026-12-27": 11
+      "2026-12-27": 10
     }
   },
   {
@@ -74,15 +74,15 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.47%",
-    "uptimeDay": "99.18%",
-    "uptimeWeek": "96.42%",
+    "uptimeDay": "99.23%",
+    "uptimeWeek": "96.58%",
     "uptimeMonth": "97.78%",
     "uptimeYear": "99.47%",
     "time": 740,
     "timeDay": 813,
-    "timeWeek": 925,
+    "timeWeek": 922,
     "timeMonth": 966,
     "timeYear": 740,
     "dailyMinutesDown": {
@@ -136,7 +136,7 @@
       "2026-12-24": 21,
       "2026-12-25": 58,
       "2026-12-26": 6,
-      "2026-12-27": 6
+      "2026-12-27": 5
     }
   },
   {
@@ -144,15 +144,15 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.50%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "97.49%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "97.65%",
     "uptimeMonth": "98.46%",
     "uptimeYear": "99.50%",
     "time": 749,
     "timeDay": 751,
-    "timeWeek": 694,
+    "timeWeek": 686,
     "timeMonth": 718,
     "timeYear": 749,
     "dailyMinutesDown": {
@@ -205,7 +205,7 @@
       "2026-12-24": 16,
       "2026-12-25": 48,
       "2026-12-26": 1,
-      "2026-12-27": 1
+      "2026-12-27": 0
     }
   }
 ]
