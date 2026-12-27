@@ -4,19 +4,19 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "99.25%",
-    "uptimeWeek": "95.20%",
-    "uptimeMonth": "97.23%",
+    "uptimeDay": "98.57%",
+    "uptimeWeek": "95.36%",
+    "uptimeMonth": "97.21%",
     "uptimeYear": "99.42%",
     "time": 426,
     "timeDay": 231,
-    "timeWeek": 241,
+    "timeWeek": 239,
     "timeMonth": 263,
     "timeYear": 426,
     "dailyMinutesDown": {
-      "2026-09-22": 43,
+      "2026-09-22": 20,
       "2026-09-23": 63,
       "2026-09-24": 90,
       "2026-09-25": 53,
@@ -65,7 +65,8 @@
       "2026-12-23": 53,
       "2026-12-24": 26,
       "2026-12-25": 68,
-      "2026-12-26": 11
+      "2026-12-26": 11,
+      "2026-12-27": 10
     }
   },
   {
@@ -73,19 +74,18 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
-    "uptime": "99.46%",
-    "uptimeDay": "99.58%",
-    "uptimeWeek": "96.02%",
-    "uptimeMonth": "97.79%",
-    "uptimeYear": "99.46%",
+    "status": "down",
+    "uptime": "99.47%",
+    "uptimeDay": "99.23%",
+    "uptimeWeek": "96.17%",
+    "uptimeMonth": "97.78%",
+    "uptimeYear": "99.47%",
     "time": 740,
     "timeDay": 1148,
-    "timeWeek": 931,
+    "timeWeek": 928,
     "timeMonth": 974,
     "timeYear": 740,
     "dailyMinutesDown": {
-      "2026-09-16": 18,
       "2026-09-18": 36,
       "2026-09-21": 96,
       "2026-09-22": 84,
@@ -135,7 +135,8 @@
       "2026-12-23": 44,
       "2026-12-24": 21,
       "2026-12-25": 58,
-      "2026-12-26": 6
+      "2026-12-26": 6,
+      "2026-12-27": 5
     }
   },
   {
@@ -143,19 +144,19 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.50%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "97.18%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "97.34%",
     "uptimeMonth": "98.46%",
     "uptimeYear": "99.50%",
     "time": 749,
     "timeDay": 728,
-    "timeWeek": 690,
+    "timeWeek": 684,
     "timeMonth": 719,
     "timeYear": 749,
     "dailyMinutesDown": {
-      "2026-09-12": 108,
+      "2026-09-12": 87,
       "2026-09-13": 46,
       "2026-09-14": 37,
       "2026-09-15": 51,
@@ -203,7 +204,8 @@
       "2026-12-23": 34,
       "2026-12-24": 16,
       "2026-12-25": 48,
-      "2026-12-26": 1
+      "2026-12-26": 1,
+      "2026-12-27": 0
     }
   }
 ]
