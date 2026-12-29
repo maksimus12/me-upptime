@@ -4,11 +4,11 @@
     "url": "https://missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/missioneurasiafield.org.ico",
     "slug": "mission-eurasia-field",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "96.96%",
-    "uptimeWeek": "97.59%",
-    "uptimeMonth": "97.14%",
+    "uptimeDay": "97.20%",
+    "uptimeWeek": "97.63%",
+    "uptimeMonth": "97.15%",
     "uptimeYear": "99.42%",
     "time": 424,
     "timeDay": 218,
@@ -66,7 +66,7 @@
       "2026-12-25": 68,
       "2026-12-26": 11,
       "2026-12-28": 16,
-      "2026-12-29": 44
+      "2026-12-29": 41
     }
   },
   {
@@ -74,15 +74,15 @@
     "url": "https://pro.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.47%",
-    "uptimeDay": "97.63%",
-    "uptimeWeek": "98.19%",
-    "uptimeMonth": "97.75%",
+    "uptimeDay": "97.86%",
+    "uptimeWeek": "98.22%",
+    "uptimeMonth": "97.76%",
     "uptimeYear": "99.47%",
     "time": 741,
     "timeDay": 764,
-    "timeWeek": 926,
+    "timeWeek": 922,
     "timeMonth": 964,
     "timeYear": 741,
     "dailyMinutesDown": {
@@ -136,7 +136,7 @@
       "2026-12-24": 21,
       "2026-12-25": 58,
       "2026-12-26": 6,
-      "2026-12-29": 34
+      "2026-12-29": 31
     }
   },
   {
@@ -144,15 +144,15 @@
     "url": "https://empower.missioneurasiafield.org/",
     "icon": "https://icons.duckduckgo.com/ip3/empower.missioneurasiafield.org.ico",
     "slug": "empower-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "99.50%",
-    "uptimeDay": "98.30%",
-    "uptimeWeek": "98.62%",
-    "uptimeMonth": "98.40%",
+    "uptimeDay": "98.52%",
+    "uptimeWeek": "98.65%",
+    "uptimeMonth": "98.41%",
     "uptimeYear": "99.50%",
     "time": 749,
     "timeDay": 739,
-    "timeWeek": 675,
+    "timeWeek": 676,
     "timeMonth": 716,
     "timeYear": 749,
     "dailyMinutesDown": {
@@ -205,7 +205,7 @@
       "2026-12-24": 16,
       "2026-12-25": 48,
       "2026-12-26": 1,
-      "2026-12-29": 25
+      "2026-12-29": 21
     }
   }
 ]
