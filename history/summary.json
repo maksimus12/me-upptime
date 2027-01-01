@@ -6,16 +6,17 @@
     "slug": "mission-eurasia-field",
     "status": "up",
     "uptime": "99.43%",
-    "uptimeDay": "99.25%",
-    "uptimeWeek": "97.61%",
-    "uptimeMonth": "96.91%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "97.72%",
+    "uptimeMonth": "96.93%",
     "uptimeYear": "99.43%",
     "time": 422,
-    "timeDay": 224,
-    "timeWeek": 225,
+    "timeDay": 185,
+    "timeWeek": 228,
     "timeMonth": 257,
     "timeYear": 422,
     "dailyMinutesDown": {
+      "2026-09-24": 27,
       "2026-09-25": 53,
       "2026-09-26": 60,
       "2026-09-28": 23,
@@ -65,8 +66,7 @@
       "2026-12-26": 11,
       "2026-12-28": 16,
       "2026-12-29": 111,
-      "2026-12-30": 26,
-      "2026-12-31": 11
+      "2026-12-30": 26
     }
   },
   {
@@ -75,18 +75,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/pro.missioneurasiafield.org.ico",
     "slug": "mission-in-profession-landing",
     "status": "up",
-    "uptime": "99.48%",
-    "uptimeDay": "99.59%",
-    "uptimeWeek": "98.64%",
-    "uptimeMonth": "97.66%",
-    "uptimeYear": "99.48%",
+    "uptime": "99.47%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.70%",
+    "uptimeMonth": "97.68%",
+    "uptimeYear": "99.47%",
     "time": 743,
-    "timeDay": 915,
-    "timeWeek": 971,
+    "timeDay": 808,
+    "timeWeek": 967,
     "timeMonth": 965,
     "timeYear": 743,
     "dailyMinutesDown": {
-      "2026-09-21": 45,
+      "2026-09-21": 96,
       "2026-09-22": 84,
       "2026-09-23": 58,
       "2026-09-24": 67,
@@ -136,8 +136,7 @@
       "2026-12-25": 58,
       "2026-12-26": 6,
       "2026-12-29": 47,
-      "2026-12-30": 21,
-      "2026-12-31": 6
+      "2026-12-30": 21
     }
   },
   {
@@ -147,17 +146,17 @@
     "slug": "empower-landing",
     "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "98.98%",
-    "uptimeMonth": "98.33%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.99%",
+    "uptimeMonth": "98.34%",
     "uptimeYear": "99.51%",
     "time": 748,
-    "timeDay": 470,
-    "timeWeek": 689,
-    "timeMonth": 713,
+    "timeDay": 533,
+    "timeWeek": 705,
+    "timeMonth": 714,
     "timeYear": 748,
     "dailyMinutesDown": {
-      "2026-09-12": 25,
+      "2026-09-12": 49,
       "2026-09-13": 46,
       "2026-09-14": 37,
       "2026-09-15": 51,
@@ -207,8 +206,7 @@
       "2026-12-25": 48,
       "2026-12-26": 1,
       "2026-12-29": 37,
-      "2026-12-30": 16,
-      "2026-12-31": 1
+      "2026-12-30": 16
     }
   }
 ]
